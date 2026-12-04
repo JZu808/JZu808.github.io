@@ -11,7 +11,7 @@ labels:
   - Next.js
 ---
 
-<img class="img-fluid rounded mx-auto d-block" src="../img/design-patterns/laf-patterns.svg" alt="Diagram of the design patterns in the UH Manoa Lost and Found app">
+<img class="img-fluid rounded mx-auto d-block" src="../img/laf-patterns.svg" alt="Diagram of the design patterns in the UH Manoa Lost and Found app">
 
 ## Every Lost and Found Box Looks the Same
 
