@@ -11,6 +11,8 @@ labels:
   - Teamwork
 ---
 
+<img width="200px" class="rounded float-start pe-4" src="../img/LaF.png">
+
 # Estimating and Tracking Effort on UH Manoa Lost & Found
 
 For the ICS 314 final project, my team of four (Riki Sanehira, Sammie Lin, Ethan Kirkham, and me) built UH Manoa Lost & Found, a Next.js site where students post lost and found items around campus. I was the project manager: I wrote most of our issues, assigned them, and kept the M1, M2, and M3 boards up to date. In M3 I also did a lot of the user interface work, including the campus map picker, the reward system, forgot password, the Report slide-out panel, the item pop-up, and the card and splash-page redesigns.
