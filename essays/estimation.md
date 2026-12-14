@@ -1,6 +1,14 @@
 ---
+layout: essay
+type: essay
 title: "Estimating and Tracking Effort on UH Manoa Lost & Found"
+# All dates must be YYYY-MM-DD format!
 date: 2026-12-13
+published: true
+labels:
+  - Time tracking
+  - Software Engineering
+  - Teamwork
 ---
 
 # Estimating and Tracking Effort on UH Manoa Lost & Found
