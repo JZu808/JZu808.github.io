@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "More Reviewer Than Typist: My Use of AI in ICS 314"
+title: "AI SLOP"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-14
 published: true
@@ -64,6 +64,8 @@ Some real prompts I used:
 AI built the item pop-up animation, the shared item cards, the splash page, photo previews on the report form, arrow buttons for multi-photo posts, and the Playwright tests that check them. It also figured out why "forgot password" worked locally but not on Vercel: the Gmail environment variables were never added to Vercel.
 
 I rejected a lot too. I threw out a font I did not like, white backgrounds on the icon cards, and posts that I thought was a nice design choice but ended up looking ugly. Claude was good at building things, but the taste and the final call came from me.
+
+Although I used AI to design some parts of the website's styling, I would much rather have a real, human UI designer to design the pages.
 
 **Cost and benefit:** we shipped far more than we could have by hand. The costs were real: it gave me a wrong project board number once, so issues went to an old board; it once almost shipped a test-only version of our layout file in a patch; and I once pushed a change straight to `main` instead of a branch.
 
