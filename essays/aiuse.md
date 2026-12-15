@@ -11,7 +11,7 @@ labels:
   - ICS 314
 ---
 
-<img width="200px" class="rounded float-start pe-4" src="../img/Screenshot_14-12-2026_15285_claude.ai.jpeg">
+<img width="600px" class="rounded float-start pe-4" src="../img/Screenshot_14-12-2026_15285_claude.ai.jpeg">
 
 ## I. Introduction
 
