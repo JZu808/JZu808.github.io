@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "AI SLOP"
+title: "AI SLOPPITY SLOP SLOP SLOP"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-14
 published: true
