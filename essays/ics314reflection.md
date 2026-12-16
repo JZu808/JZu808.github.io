@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Beyond the Browser: What ICS 314 Taught Me About Software Engineering"
+title: "What ICS 314 Taught Me About Software Engineering"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-15
 published: true
