@@ -31,10 +31,10 @@ We built it as our final project for ICS 314 (Software Engineering) in Fall 2026
 ## What it does
 
 - **Browse:** every active post shows as a card with a photo, where it was lost or found, and when. You can search by keyword and filter by type, category, and location.
-- **Item pop-up:** clicking a card opens the full details in a pop-up that grows out of the card, so you never leave the page.
+- **Item pop-up:** clicking a card opens the full details in a modal that grows out of the card, so you never leave the page.
 - **Report an item:** a form for posting a lost or found item, with photo previews before you post and a map to mark the spot.
 - **Rewards:** people who lost something can offer a reward, which shows as a gold badge on the card.
-- **Dashboard:** your own posts and saved items in one place.
+- **Dashboard:** your own posts and saved items in one place, along with notifications telling you whether someone may have found the items you lost.
 - **Accounts:** sign up with a @hawaii.edu email, plus working "forgot password" emails.
 
 <img class="img-fluid" src="../img/lost-and-found/lost-and-found-browse-filter.png">
@@ -49,7 +49,7 @@ I was the **project manager**. I wrote most of the issues, assigned them, and ke
 
 I also **led the UI design**, especially in Milestone 3. The look comes from UH Manoa green with black and white, heavy block titles, and bold "poster" cards. Things I built or redesigned:
 
-- The browse page cards and the item pop-up animation
+- The browse page cards and dynamic animations
 - The splash page and the Home page
 - The dashboard redesign to match the rest of the site
 - Photo previews on the report form and arrow buttons for posts with more than one photo
@@ -59,11 +59,7 @@ Earlier, I deployed the app to Vercel, changed the template branding, and built 
 
 ## What I learned
 
-- **Working as a team on one codebase.** Issues, branches, and pull requests felt slow at first, but they kept four people from breaking each other's work.
+- **Working as a team on a single codebase.** Issues, branches, and pull requests felt slow and tedious, but they kept four people from breaking each other's work.
 - **Full-stack basics.** I connected a React front end to a Postgres database through Prisma and deployed it with environment variables on Vercel.
 - **Design takes many rounds.** The browse page went through several versions: different fonts, tilted cards, a pin on each card, and different colors, before landing on what you see here.
 - **Testing before shipping.** Automated Playwright tests and lint checks caught problems before they reached the live site.
-
-## AI use
-
-I used Claude (Anthropic) throughout this project to write and test code, try out design ideas, and help write this page. I made the design decisions, tested every change on my own computer, and reviewed each pull request before merging.
